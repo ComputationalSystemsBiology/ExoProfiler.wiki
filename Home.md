@@ -1,0 +1,7 @@
+## This is the wiki of ExoProfiler
+
+To reproduce the figures used in the article, you can follow the instructions [here](https://github.com/ComputationalSystemsBiology/ExoProfiler/tree/master/data).
+
+For GR motif with GR ChIP-exo data, the program outputs 
+
+
